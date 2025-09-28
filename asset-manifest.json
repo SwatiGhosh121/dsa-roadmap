@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/dsa-roadmap/static/css/main.e6c13ad2.css",
+    "main.js": "/dsa-roadmap/static/js/main.2da2dd5e.js",
+    "static/js/453.e7cf249b.chunk.js": "/dsa-roadmap/static/js/453.e7cf249b.chunk.js",
+    "index.html": "/dsa-roadmap/index.html",
+    "main.e6c13ad2.css.map": "/dsa-roadmap/static/css/main.e6c13ad2.css.map",
+    "main.2da2dd5e.js.map": "/dsa-roadmap/static/js/main.2da2dd5e.js.map",
+    "453.e7cf249b.chunk.js.map": "/dsa-roadmap/static/js/453.e7cf249b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.2da2dd5e.js"
+  ]
+}
